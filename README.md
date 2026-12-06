@@ -12,8 +12,6 @@ Nạp trực tiếp như Chrome Extension (Khuyên dùng trên PC / Kiwi Browser
 5. Chọn thư mục dự án: `f:\suroi_freefireaim`.
 6. Mở trang [suroi.io](https://suroi.io) (hoặc `http://localhost:3000`), hệ thống sẽ nạp cả bộ hỗ trợ ngắm bắn và trợ lý ném lựu đạn.
 
-Toàn bộ tiện ích chạy độc lập, **hoàn toàn không can thiệp hay sửa đổi mã nguồn gốc của Suroi**.
-
 ---
 
 ## 1. Tính năng Nổi bật
