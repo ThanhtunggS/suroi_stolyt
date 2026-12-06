@@ -2,7 +2,15 @@
 
 > Play and feel it
 
-Tiện ích mở rộng (Web Extension & Tampermonkey Userscript) dành cho Suroi.io trên nền web (hỗ trợ cả Mobile và Desktop).
+How to use:
+
+Nạp trực tiếp như Chrome Extension (Khuyên dùng trên PC / Kiwi Browser)
+1. Mở trình duyệt Chrome / Edge / Brave (hoặc Kiwi Browser trên Android).
+2. Truy cập địa chỉ `chrome://extensions/`.
+3. Bật chế độ **Developer mode** (Chế độ dành cho nhà phát triển) ở góc trên bên phải.
+4. Nhấn nút **Load unpacked** (Tải tiện ích đã giải nén).
+5. Chọn thư mục dự án: `f:\suroi_freefireaim`.
+6. Mở trang [suroi.io](https://suroi.io) (hoặc `http://localhost:3000`), hệ thống sẽ nạp cả bộ hỗ trợ ngắm bắn và trợ lý ném lựu đạn.
 
 Toàn bộ tiện ích chạy độc lập, **hoàn toàn không can thiệp hay sửa đổi mã nguồn gốc của Suroi**.
 
