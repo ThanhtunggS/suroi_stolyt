@@ -9,7 +9,7 @@ Nạp trực tiếp như Chrome Extension (Khuyên dùng trên PC / Kiwi Browser
 2. Truy cập địa chỉ `chrome://extensions/`.
 3. Bật chế độ **Developer mode** (Chế độ dành cho nhà phát triển) ở góc trên bên phải.
 4. Nhấn nút **Load unpacked** (Tải tiện ích đã giải nén).
-5. Chọn thư mục dự án: `f:\suroi_freefireaim`.
+5. Chọn thư mục dự án: `suroi_stolyt.
 6. Mở trang [suroi.io](https://suroi.io) (hoặc `http://localhost:3000`), hệ thống sẽ nạp cả bộ hỗ trợ ngắm bắn và trợ lý ném lựu đạn.
 
 ---
