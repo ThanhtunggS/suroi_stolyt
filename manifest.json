@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "StolyT Suroi",
+  "version": "1.4.0",
+  "description": "Play and feel it",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://suroi.io/*",
+    "http://localhost:*/*",
+    "http://127.0.0.1:*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://suroi.io/*",
+        "http://localhost:*/*",
+        "http://127.0.0.1:*/*"
+      ],
+      "js": ["suroi_aim_assist.js", "suroi_melee_assist.js", "suroi_frag_assist.js", "suroi_autofire.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
